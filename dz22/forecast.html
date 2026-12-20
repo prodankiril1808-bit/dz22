@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Прогноз погоди</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><a href="index.html">Сьогодні</a><a class="active" href="forecast.html">Прогноз</a></nav></header>
+<main>
+<h1>Прогноз погоди</h1>
+<form id="search"><input id="city" placeholder="Введіть місто" aria-label="Місто"><button>Знайти</button></form>
+<p id="loading" hidden>Завантаження...</p><p id="error" role="alert"></p>
+<h2 id="location"></h2>
+<section class="glass"><h2>Динаміка температури (24 год)</h2><div class="chart"><canvas id="tempChart"></canvas></div></section>
+<section><h2>По годинах</h2><div id="hours" class="grid"></div></section>
+<section><h2>Прогноз на 5 днів</h2><div id="days" class="grid"></div></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+<script type="module" src="js/forecast.js"></script>
+</body></html>

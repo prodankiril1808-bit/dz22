@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Погода сьогодні</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><a class="active" href="index.html">Сьогодні</a><a href="forecast.html">Прогноз</a></nav></header>
+<main>
+<h1>Погода сьогодні</h1>
+<form id="search"><input id="city" placeholder="Введіть місто" aria-label="Місто"><button>Знайти</button></form>
+<p id="loading" hidden>Завантаження...</p><p id="error" role="alert"></p>
+<section id="weather" class="glass" aria-live="polite"></section>
+</main>
+<script type="module" src="js/weather.js"></script>
+</body></html>
